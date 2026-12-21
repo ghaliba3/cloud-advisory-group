@@ -4,7 +4,7 @@
   // Formspree form that delivers to support@cloudadvisory.au. Change it here.
   const CHAT_ENDPOINT = "https://formspree.io/f/xyezrzyw";
 
-  const AREAS = ["AWS", "Microsoft Azure", "Google Cloud", "Salesforce", "APIs and integration", "AI & ML"];
+  const AREAS = ["AWS", "Microsoft Azure", "Google Cloud", "Cybersecurity", "APIs and integration", "AI & ML"];
   const NEEDS = ["New build or migration", "Architecture review", "Cost optimisation", "Security and compliance", "Ongoing support", "Something else"];
   const TIMING = ["As soon as possible", "Within 3 months", "3 to 6 months", "Just exploring"];
 
